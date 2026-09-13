@@ -1,0 +1,122 @@
+{
+  "project": "task-continuity",
+  "version": "0.1.0",
+  "integration_type": "reference patch against an exact customized Hermes base; not a stock installer",
+  "hermes_version_family": "0.20.0",
+  "upstream_reference_commit": "81413f00772d7b096377841242a4e978e5ed77fd",
+  "patch_sha256": "f2c20460d74934995a64f877d5576d0a742a7e752ed7aa11ea804651427a76d3",
+  "files": [
+    {
+      "path": "agent/agent_init.py",
+      "before_sha256": "fcb510ad998b968b15d80d8058f9a8d964606ded07807f99bb5b94d9cf92ac26",
+      "after_sha256": "3969bc33f50fd329302c3e40e8e9e39009ac770cdcf6945dfa455d48ccb6eeec",
+      "new_file": false
+    },
+    {
+      "path": "agent/agent_runtime_helpers.py",
+      "before_sha256": "d7e043fcf14d13ed0d24cf38fbd979cf5f39c4b3cc1ad893edd4a67ab23e8737",
+      "after_sha256": "ea5262ec2d3287dec30beb375fd72d3b0b967ccca39ede7669215e1a331c8c09",
+      "new_file": false
+    },
+    {
+      "path": "agent/exhaustion_continuation.py",
+      "before_sha256": "8f780758fb788ccd229bdc4caa7490804a6868d5a7cb88aaeb5eeb710bb27632",
+      "after_sha256": "ba9aa8d83ec8cb1c4862b31cacf76c68843770ce0d317173c0e6b7abe196a683",
+      "new_file": false
+    },
+    {
+      "path": "agent/tool_executor.py",
+      "before_sha256": "fe9103d021907ab4f88048d0d0e551db29ae6d9a75661bd00617e676161dbcdf",
+      "after_sha256": "8b32178a2deec971d71d63eced3f4d6b8350bdb6e88e3b17b0cdb72f8acfc0ca",
+      "new_file": false
+    },
+    {
+      "path": "agent/turn_context.py",
+      "before_sha256": "0424b20f630f1867c898daff13943c1b15720ac1ae79b852b1de73849d85671f",
+      "after_sha256": "9fef57fb8e1dca5f3fae0aebde36167ed5ce18a9d5edd16f14409c10a4aca1f2",
+      "new_file": false
+    },
+    {
+      "path": "agent/turn_finalizer.py",
+      "before_sha256": "95771d4cf06fe43440703de10766c6df24aa2c62cfa938eb3bc7d26ddb5d7e58",
+      "after_sha256": "8cfe40dd49f1bab2e9aff1d29154870ea5b6962f1ec0b04405f7b653d603971e",
+      "new_file": false
+    },
+    {
+      "path": "gateway/run.py",
+      "before_sha256": "ccc4d2ed2f215c8420d35de899020efb6b6417f2d2f0e1559789842d20d4c935",
+      "after_sha256": "5784a574fffe92929dd5c4a9618f442b56bc50309bf8109085417c0907e38b94",
+      "new_file": false
+    },
+    {
+      "path": "gateway/session.py",
+      "before_sha256": "8441ebf781934a808486d7301e240609eba7bcb403ee0f1090129a93a9ef4b4b",
+      "after_sha256": "d03a24abcb43daa62add82a21ca86863640655222e3ba40258e1649214cb1c91",
+      "new_file": false
+    },
+    {
+      "path": "hermes_session_recovery.py",
+      "before_sha256": null,
+      "after_sha256": "5aff389fbb6c83555b73535f2470a133282d179dfb2bc0d07330690abb743d86",
+      "new_file": true
+    },
+    {
+      "path": "hermes_state.py",
+      "before_sha256": "30591a935a94d44d761ddbadec6a7c205e958a2902d82e92acf926d56436c727",
+      "after_sha256": "d2b460ce38e8d0d93a78347885f94282a9685b92846c6b425863c6e98f7c4e01",
+      "new_file": false
+    },
+    {
+      "path": "run_agent.py",
+      "before_sha256": "207d3efa2bbc2ca242713b19b5290f3438390d5474e68d5cb349f9dc1bc9e839",
+      "after_sha256": "5faa2a0d83334adc0f11ce8bf6ee0ff05470fd5e3a925a471ed650cbbe8a117b",
+      "new_file": false
+    },
+    {
+      "path": "tests/agent/test_parent_exhaustion_wiring.py",
+      "before_sha256": null,
+      "after_sha256": "4149082ce12ad18ace6fcd7db5758a88367510d5b427af51121844f45d47930c",
+      "new_file": true
+    },
+    {
+      "path": "tests/agent/test_task_checkpoint_turns.py",
+      "before_sha256": null,
+      "after_sha256": "d2398e85eea87c014b7d389d1967c3381eb9055b0b139783ae6b2e470d177692",
+      "new_file": true
+    },
+    {
+      "path": "tests/gateway/test_active_expiry_continuity.py",
+      "before_sha256": null,
+      "after_sha256": "7bb3bc85e6f920aaec1fab864e7c2c6d70c19eb5e0522d67a923829de9f79af5",
+      "new_file": true
+    },
+    {
+      "path": "tests/test_session_recovery.py",
+      "before_sha256": null,
+      "after_sha256": "d533a6ba21589c93e20e1b2ba2e522a43b0c25e5fc889862cd90ab4d1b812001",
+      "new_file": true
+    },
+    {
+      "path": "tests/tools/test_task_checkpoint.py",
+      "before_sha256": null,
+      "after_sha256": "289e0b310abbcb3207f350b7395d52e1ffa76db785bce2019d34a5000d0c31e2",
+      "new_file": true
+    },
+    {
+      "path": "tools/task_checkpoint.py",
+      "before_sha256": null,
+      "after_sha256": "56b5ac51c59be38c0838caec327d29e731b0943eaa77699f6da882e3f8b7b4dd",
+      "new_file": true
+    },
+    {
+      "path": "tools/todo_tool.py",
+      "before_sha256": "3acc632b74c6d51f5888b5b6dd4f0aa6fd8659730d990ddc43dd9217e77cddcf",
+      "after_sha256": "b9b10d730495e3923f640bc35c84f2767a1e33576f031239ffb111cd170215e3",
+      "new_file": false
+    }
+  ],
+  "standalone_core_files": [
+    "tools/task_checkpoint.py",
+    "tests/tools/test_task_checkpoint.py"
+  ]
+}
