@@ -2,7 +2,32 @@
 
 Start a **new project with ready-to-use agent instructions**, or try a single practice. The portable starter 1.0.0 uses short Markdown files for [Hermes Agent](https://github.com/NousResearch/hermes-agent) and other tools that read `AGENTS.md`. No account, active profile or model is needed to assemble it. It does not install Hermes or change your configuration.
 
-## Start a new project
+## Download a package
+
+**New here?** [Download Core](https://github.com/SaikaAco/hermes-harness-lab/releases/latest/download/hermes-harness-core.zip), unzip it into a new folder and read `AGENTS.md` before opening the folder with your agent. No Git or Python required. Don't unzip over an existing project or profile.
+
+| Download | What's inside |
+|---|---|
+| [Full ZIP](https://github.com/SaikaAco/hermes-harness-lab/releases/latest/download/hermes-harness-full.zip) | Core plus all 11 optional skills |
+| [All skills ZIP](https://github.com/SaikaAco/hermes-harness-lab/releases/latest/download/hermes-skills-all.zip) | Just the 11 skills, with their support files and notices |
+| [Building rules ZIP](https://github.com/SaikaAco/hermes-harness-lab/releases/latest/download/agent-building-rules.zip) | Just the development rulebook, examples and maintainer check |
+
+Core contains all nine guidance modules, including the rulebook. **No package includes Hermes Desktop or installs anything.** For an existing project, read the guidance first and adopt only what you need.
+
+### Download one skill
+
+| Purpose | Individual ZIPs |
+|---|---|
+| Clarify a decision | [WF](https://github.com/SaikaAco/hermes-harness-lab/releases/latest/download/wf.zip) · [Wayfinder](https://github.com/SaikaAco/hermes-harness-lab/releases/latest/download/wayfinder.zip) · [Bounded Grilling](https://github.com/SaikaAco/hermes-harness-lab/releases/latest/download/bounded-grilling.zip) |
+| Show an idea | [Visual Briefs](https://github.com/SaikaAco/hermes-harness-lab/releases/latest/download/burnable-visual-briefs.zip) · [Prototype](https://github.com/SaikaAco/hermes-harness-lab/releases/latest/download/prototype.zip) |
+| Plan work | [To Spec](https://github.com/SaikaAco/hermes-harness-lab/releases/latest/download/to-spec.zip) · [To Tickets](https://github.com/SaikaAco/hermes-harness-lab/releases/latest/download/to-tickets.zip) · [Kanban Workflows](https://github.com/SaikaAco/hermes-harness-lab/releases/latest/download/kanban-workflows.zip) |
+| Manage the setup | [Context Budget](https://github.com/SaikaAco/hermes-harness-lab/releases/latest/download/context-budget-orchestration.zip) · [Skill Lifecycle](https://github.com/SaikaAco/hermes-harness-lab/releases/latest/download/skill-lifecycle-management.zip) · [Backup & Recovery](https://github.com/SaikaAco/hermes-harness-lab/releases/latest/download/hermes-backup-recovery.zip) |
+
+Read `skills/<name>/SKILL.md` and keep the whole skill folder together. **Prototype requires Wayfinder.** WF uses Wayfinder for its optional evidence workflow. See [how to inspect and install one skill](https://github.com/SaikaAco/saika-hermes-skills#inspect-and-install-one-skill).
+
+[Release notes and versions](https://github.com/SaikaAco/hermes-harness-lab/releases/latest) · [SHA-256 checksums](https://github.com/SaikaAco/hermes-harness-lab/releases/latest/download/SHA256SUMS). Choose a named ZIP, not GitHub's automatic source archive.
+
+## Start a new project from source
 
 From a private directory containing a reviewed checkout named `hermes-harness-lab`, use Python 3.11+ on a POSIX filesystem. Choose a **new** directory outside any live profile or existing project.
 
@@ -40,7 +65,7 @@ Use a trusted **Python 3.11+** interpreter, standard library only, on a POSIX fi
 python3 -I -S -B hermes-harness-lab/projects/starter/export.py --only permissions --out review-one
 ```
 
-**All nine**, including development: separately obtain the [matching public rulebook](https://github.com/SaikaAco/agent-building-rules/blob/555c8c93dacecf87364a7aa119e7b112e6bc4cfa/BUILDING_RULES.md) if you have permission to use it. Place its checkout alongside the Lab or point `--rules` at the standalone `BUILDING_RULES.md`. The required file SHA-256 is `8a25b8d37fb291bfd72427257aa17eda054da40e27814879759e96c6bb6df012`. A different revision is not silently substituted. The Lab does not distribute the rulebook or grant rights to it.
+**All nine**, including development: separately obtain the [matching public rulebook](https://github.com/SaikaAco/agent-building-rules/blob/555c8c93dacecf87364a7aa119e7b112e6bc4cfa/BUILDING_RULES.md) if you have permission to use it. Place its checkout alongside the Lab or point `--rules` at the standalone `BUILDING_RULES.md`. The required file SHA-256 is `8a25b8d37fb291bfd72427257aa17eda054da40e27814879759e96c6bb6df012`. A different revision is not silently substituted. The Lab source checkout does not contain the rulebook. The Core and Full ZIPs include it as a separate work, not covered by the Lab license.
 
 ```sh
 python3 -I -S -B hermes-harness-lab/projects/starter/export.py --all --rules agent-building-rules/BUILDING_RULES.md --out review-all
@@ -61,7 +86,7 @@ python3 -I -S -B hermes-harness-lab/projects/starter/export.py --only principles
 3. In a fresh session rooted at your new project, ask which project instructions are available and which file governs a draft-only request. With `permissions` selected, expect `guidance/permissions.md` and no delivery action. If your client does not load `AGENTS.md`, supply the reviewed instructions explicitly. A correct answer does not prove access control. These texts cannot grant access, constrain tools, isolate tests or authorize a release.
 4. To remove **any component**, stop supplying that file and withdraw only your own reference with authority. To update, export to another new directory, compare the relevant files and change only approved references. Restore the previous reference to roll back. Retain dependent records and apply your own retention policy to unreferenced copies. There is no service or uninstall command.
 
-**Optional skills** live in [Saika Hermes Skills](https://github.com/SaikaAco/saika-hermes-skills), a separately maintained tap. Review each package’s compatibility, permissions and notices independently. None is required or selected here.
+**Optional skills** live in [Saika Hermes Skills](https://github.com/SaikaAco/saika-hermes-skills), a separately maintained tap. Review each package’s compatibility, permissions and notices independently. The source exporter does not select or install skills.
 
 ## Historical reference · Task Continuity 0.1.0
 
