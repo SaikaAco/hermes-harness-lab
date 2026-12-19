@@ -1,5 +1,12 @@
 # Changelog
 
+## Portable starter 1.0.0
+
+- Added independently selectable Markdown guidance and an offline exporter for a new review directory.
+- Added an opt-in project mode that writes `AGENTS.md` and only the selected guidance in a new folder.
+- Made development guidance an explicit, content-pinned local input from Agent Building Rules. No bundled rulebook, skills or runtime changes.
+- Extended the exact repository inventory. Task Continuity remains a separate historical reference.
+
 ## task-continuity-v0.1.0
 
 - Added Task Continuity as the first code project in Hermes Harness Lab.
