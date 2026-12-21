@@ -1,8 +1,10 @@
 # Hermes Harness Lab
 
-Start a **new project with ready-to-use agent instructions**, or try a single practice. The portable starter 1.0.0 uses short Markdown files for [Hermes Agent](https://github.com/NousResearch/hermes-agent) and other tools that read `AGENTS.md`. No account, active profile or model is needed to assemble it. It does not install Hermes or change your configuration.
+Start a **new project with ready-to-use agent instructions**, or try a single practice. The portable starter uses short Markdown files for [Hermes Agent](https://github.com/NousResearch/hermes-agent) and other tools that read `AGENTS.md`. No account, active profile or model is needed to assemble it. It does not install Hermes or change your configuration.
 
 ## Download a package
+
+ZIPs are [release snapshots](https://github.com/SaikaAco/hermes-harness-lab/releases/latest). For newer component changes, see [Unreleased](CHANGELOG.md#unreleased) and [use the source checkout](#start-a-new-project-from-source). Need only the rules? [Open the exact rulebook used by this checkout](https://raw.githubusercontent.com/SaikaAco/agent-building-rules/8f7eb7a2e0a6a5fba6ca63afe576ae9e90cefebc/BUILDING_RULES.md).
 
 **New here?** [Download Core](https://github.com/SaikaAco/hermes-harness-lab/releases/latest/download/hermes-harness-core.zip), unzip it into a new folder and read `AGENTS.md` before opening the folder with your agent. No Git or Python required. Don't unzip over an existing project or profile.
 
@@ -65,7 +67,7 @@ Use a trusted **Python 3.11+** interpreter, standard library only, on a POSIX fi
 python3 -I -S -B hermes-harness-lab/projects/starter/export.py --only permissions --out review-one
 ```
 
-**All nine**, including development: separately obtain the [matching public rulebook](https://github.com/SaikaAco/agent-building-rules/blob/555c8c93dacecf87364a7aa119e7b112e6bc4cfa/BUILDING_RULES.md) if you have permission to use it. Place its checkout alongside the Lab or point `--rules` at the standalone `BUILDING_RULES.md`. The required file SHA-256 is `8a25b8d37fb291bfd72427257aa17eda054da40e27814879759e96c6bb6df012`. A different revision is not silently substituted. The Lab source checkout does not contain the rulebook. The Core and Full ZIPs include it as a separate work, not covered by the Lab license.
+**All nine**, including development: separately obtain the [matching public rulebook](https://github.com/SaikaAco/agent-building-rules/blob/8f7eb7a2e0a6a5fba6ca63afe576ae9e90cefebc/BUILDING_RULES.md) if you have permission to use it. Place its checkout alongside the Lab or point `--rules` at the standalone `BUILDING_RULES.md`. The required file SHA-256 is `bcc344b22515943d420d076cd482073c8a2bd5ed7bcd945fe3eaa2a2dd098fb5`. A different revision is not silently substituted. The Lab source checkout does not contain the rulebook. The Core and Full ZIPs include it as a separate work, not covered by the Lab license.
 
 ```sh
 python3 -I -S -B hermes-harness-lab/projects/starter/export.py --all --rules agent-building-rules/BUILDING_RULES.md --out review-all

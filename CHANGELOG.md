@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased
+
+- Updated the Building Rules pin in the source exporter. Plans and implementation phases are not message quotas. Keep diagnosed fixes and verification in the original ticket and respect explicit limits.
+- Routine handoffs update project records, not `AGENTS.md`. No other guidance modules or skills changed.
+
 ## Portable starter 1.0.0
 
 - Added independently selectable Markdown guidance and an offline exporter for a new review directory.
