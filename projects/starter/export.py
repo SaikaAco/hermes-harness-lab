@@ -13,7 +13,7 @@ MODULES = {
     "roles": "95575001442186ab71810fa735c35d91a18c42048d46b8e6b4edab39a8bead52",
     "research": "2d58139c9102a621f5b21c19d200a8fedac6a33520f35bf00dfe3c1c635c6f94",
     "wiki": "69d8dd44c0584978fe3a5d748ee1028ac0cb7c8f93c2cfbdedb34f20ad083e69",
-    "development": "bcc344b22515943d420d076cd482073c8a2bd5ed7bcd945fe3eaa2a2dd098fb5",
+    "development": "8914c2679e99b3c4af675e034ac59ed6b9cfdcc1d3fe3e878df858ccb4759591",
     "delegation": "6ad5d10503efd2ff74d98c69902917d30eee5ec2ccbeabd75057e1f828374a12",
     "testing": "26f00afaa886dfabba830d200e23073c4db6d954cf28df5518db651ef1f57f5f",
     "workspace": "42ee1b1a93f43a2b26683461c1090b4270092ced66d8b3fb851b0a2b43b99066",

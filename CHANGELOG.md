@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- [Updated the Building Rules](https://github.com/SaikaAco/agent-building-rules/commit/c926e42fcbed1cd43cfe4eedbf44173163d5d040). Link to routine checks instead of copying them into handoffs, reserve `AGENTS.md` for lasting instructions, and reuse reliable failure evidence before repeating risky actions. Check whether removing work solves the problem before adding a mechanism.
+
 - Updated the Building Rules pin in the source exporter. Plans and implementation phases are not message quotas. Keep diagnosed fixes and verification in the original ticket and respect explicit limits.
 - Routine handoffs update project records, not `AGENTS.md`. No other guidance modules or skills changed.
 
